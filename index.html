@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSee - Hệ thống giải quyết vấn đề cho tổ chức</title>
+    <meta name="description"
+        content="CSee giúp CEO và đội ngũ lãnh đạo nhìn rõ điểm nghẽn vận hành, chẩn đoán nguyên nhân gốc rễ, và triển khai lộ trình xử lý có hệ thống.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">CSee</a>
+            <nav class="nav-links">
+                <a href="#home" class="nav-link">Trang chủ</a>
+                <a href="#about" class="nav-link">Về CSee</a>
+                <a href="#solutions" class="nav-link">Giải pháp</a>
+                <a href="#cases" class="nav-link">Ứng dụng thực tế</a>
+                <a href="#case-study" class="nav-link">Case Study</a>
+                <a href="#insight" class="nav-link">Insight</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-link">Liên hệ</a>
+            </nav>
+            <div class="header-actions">
+                <a href="#demo" class="btn btn-secondary btn-sm d-none-mobile">Xem demo</a>
+                <a href="#contact" class="btn btn-primary btn-sm">Đăng ký tư vấn</a>
+            </div>
+            <button class="menu-toggle d-none-desktop" aria-label="Toggle menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- SECTION 1: HERO -->
+    <section class="hero section-alt" id="home">
+        <div class="container">
+            <div class="hero-grid grid-2">
+                <div class="hero-content reveal-on-scroll fade-in-up">
+                    <div class="badge mb-4">Hệ thống giải quyết vấn đề cho tổ chức</div>
+                    <h1 class="hero-title mb-6">Nhìn rõ điểm nghẽn.<br>Xử lý tận gốc.</h1>
+                    <p class="hero-subtitle mb-8">Giúp CEO và đội ngũ lãnh đạo nhìn rõ điểm nghẽn vận hành, chẩn đoán
+                        đúng nguyên nhân gốc rễ, và triển khai lộ trình xử lý có hệ thống để nâng năng lực thực thi toàn
+                        tổ chức.</p>
+
+                    <ul class="hero-bullets mb-8">
+                        <li>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Thấy rõ biểu hiện và mẫu hình vấn đề trong tổ chức</span>
+                        </li>
+                        <li>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Không dừng ở triệu chứng, đi tới nguyên nhân gốc rễ</span>
+                        </li>
+                        <li>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Ưu tiên đúng điểm nghẽn có tác động lớn nhất</span>
+                        </li>
+                        <li>
+                            <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                            <span>Chuyển insight thành quyết định và hành động rõ ràng</span>
+                        </li>
+                    </ul>
+
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Đăng ký tư vấn</a>
+                        <a href="#demo" class="btn btn-secondary">Xem demo báo cáo</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal-on-scroll fade-in-up delay-2">
+                    <div class="mock-dashboard">
+                        <!-- Simulated Top Bar -->
+                        <div class="mock-dash-header">
+                            <div class="mock-dash-title">Organization: TechSME (120 Employees) | CEO: Minh Hoang</div>
+                            <div class="mock-dash-user" style="border: 2px solid var(--c-teal);"></div>
+                        </div>
+
+                        <!-- Simulated Main View -->
+                        <div class="mock-dash-body grid-2">
+                            <!-- Radar Chart Mock -->
+                            <div class="mock-card radar-card">
+                                <div class="mock-card-title">CSee Organizational Capability Radar</div>
+                                <div class="mock-radar">
+                                    <svg width="100%" height="100%" viewBox="-140 -140 280 280">
+                                        <!-- Grid lines -->
+                                        <g stroke="#E2E8F0" stroke-dasharray="3,3" fill="none">
+                                            <polygon points="0,-20 19,-6 12,16 -12,16 -19,-6" />
+                                            <polygon points="0,-40 38,-12 24,32 -24,32 -38,-12" />
+                                            <polygon points="0,-60 57,-18 35,49 -35,49 -57,-18" />
+                                            <polygon points="0,-80 76,-25 47,65 -47,65 -76,-25" />
+                                            <polygon points="0,-100 95,-31 59,81 -59,81 -95,-31" />
+                                        </g>
+                                        <!-- Axes -->
+                                        <g stroke="#E2E8F0" stroke-width="1">
+                                            <line x1="0" y1="0" x2="0" y2="-100" />
+                                            <line x1="0" y1="0" x2="95" y2="-31" />
+                                            <line x1="0" y1="0" x2="59" y2="81" />
+                                            <line x1="0" y1="0" x2="-59" y2="81" />
+                                            <line x1="0" y1="0" x2="-95" y2="-31" />
+                                        </g>
+                                        <!-- Data Polygon -->
+                                        <polygon points="0,-60 66.5,-21.7 50.15,68.85 -38.35,52.65 -33.25,-10.85" fill="rgba(20, 184, 166, 0.2)" stroke="#14B8A6" stroke-width="2" />
+                                        <!-- Data Points -->
+                                        <circle cx="0" cy="-60" r="4" fill="#14B8A6" />
+                                        <circle cx="66.5" cy="-21.7" r="4" fill="#14B8A6" />
+                                        <circle cx="50.15" cy="68.85" r="4" fill="#14B8A6" />
+                                        <circle cx="-38.35" cy="52.65" r="4" fill="#14B8A6" />
+                                        <circle cx="-33.25" cy="-10.85" r="5" fill="#ef4444" /> <!-- Bottleneck point -->
+                                    </svg>
+                                    <div class="radar-labels">
+                                        <div class="rl-item rl-t">Chiến lược (60%)</div>
+                                        <div class="rl-item rl-tr">Nhân sự (70%)</div>
+                                        <div class="rl-item rl-br">Văn hóa (85%)</div>
+                                        <div class="rl-item rl-bl">Tài chính (65%)</div>
+                                        <div class="rl-item rl-tl" style="color: #ef4444; font-weight: 700;">Thực thi (35%)</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Issue clusters -->
+                            <div class="mock-sidebar">
+                                <div class="mock-card mb-4 priority-card" style="background:#0F172A; color:white;">
+                                    <div class="mock-card-title" style="color:#94A3B8;">Critical Bottlenecks (Top 3)</div>
+                                    <div class="mock-item danger" style="color:white;">
+                                        <div class="mi-dot"></div> CEO sa lầy vào vận hành (88%)
+                                    </div>
+                                    <div class="mock-item warning" style="color:white;">
+                                        <div class="mi-dot"></div> Xung đột mục tiêu chéo khối (76%)
+                                    </div>
+                                    <div class="mock-item info" style="color:white;">
+                                        <div class="mi-dot"></div> Thiếu tiêu chuẩn đo lường (62%)
+                                    </div>
+                                </div>
+                                <div class="mock-card root-cause-card" style="background: url('assets/csee_dashboard_ui_1773884547640.png') center/cover; position: relative; color: white; border: none; overflow: hidden;">
+                                    <div style="position: absolute; top:0; left:0; right:0; bottom:0; background: rgba(15, 23, 42, 0.85);"></div>
+                                    <div style="position:relative; z-index: 1; min-height: 120px; display: flex; flex-direction: column; justify-content: center;">
+                                        <div class="mock-card-title" style="color: #94A3B8; text-transform:none; letter-spacing:0;">Chỉ số OEI (Org Execution Index)</div>
+                                        <div style="font-size: 3rem; font-weight: 700; color: #5EEAD4; line-height: 1; margin: 4px 0;">61<span style="font-size: 1rem; color: #94A3B8; font-weight: 400;">/100</span></div>
+                                        <div style="font-size: 0.875rem; color: #cbd5e1; margin-top: 4px;">Nguy cơ mất đà tăng trưởng nếu không chuẩn hóa năng lực phân quyền.</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: SYMPTOMS (Những dấu hiệu) -->
+    <section class="section section-dark" id="symptoms">
+        <div class="container">
+            <div class="text-center mb-12 reveal-on-scroll fade-in-up">
+                <h2 class="mb-4">Những dấu hiệu CEO SME thường gặp</h2>
+                <p style="max-width: 600px; margin: 0 auto; font-size: 1.125rem;">Nhiều doanh nghiệp không thiếu nỗ lực.
+                    Họ thiếu một cách nhìn đủ rõ để phân biệt đâu là biểu hiện, đâu là vấn đề thật sự cần giải quyết.
+                </p>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="symptom-card reveal-on-scroll fade-in-up delay-1">
+                    <div class="sc-icon">01</div>
+                    <div class="sc-title">Việc quan trọng liên tục chậm hoặc trượt</div>
+                </div>
+                <div class="symptom-card reveal-on-scroll fade-in-up delay-2">
+                    <div class="sc-icon">02</div>
+                    <div class="sc-title">Leader xử lý nhiều nhưng vấn đề vẫn quay lại</div>
+                </div>
+                <div class="symptom-card reveal-on-scroll fade-in-up delay-3">
+                    <div class="sc-icon">03</div>
+                    <div class="sc-title">CEO bị kéo sâu vào vận hành hằng ngày</div>
+                </div>
+                <div class="symptom-card reveal-on-scroll fade-in-up delay-1">
+                    <div class="sc-icon">04</div>
+                    <div class="sc-title">Phối hợp giữa phòng ban thiếu thông suốt</div>
+                </div>
+                <div class="symptom-card reveal-on-scroll fade-in-up delay-2">
+                    <div class="sc-icon">05</div>
+                    <div class="sc-title">Đội ngũ thấy bất cập nhưng không xử lý đến gốc</div>
+                </div>
+                <div class="symptom-card reveal-on-scroll fade-in-up delay-3">
+                    <div class="sc-icon">06</div>
+                    <div class="sc-title">Tổ chức tăng trưởng nhanh hơn năng lực quản trị</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: HOW CSEE SOLVES -->
+    <section class="section section-alt" id="solutions">
+        <div class="container">
+            <div class="grid-2 align-center">
+                <div class="reveal-on-scroll fade-in-up">
+                    <div class="badge mb-4">Phương pháp luận</div>
+                    <h2 class="mb-6">CSee giải quyết vấn đề như thế nào?</h2>
+                    <p class="mb-8">Chúng tôi chuyển hóa những triệu chứng rời rạc thành bức tranh rõ ràng, giúp lãnh
+                        đạo ưu tiên điểm nghẽn có đòn bẩy lớn nhất.</p>
+                </div>
+                <div class="solution-cards">
+                    <div class="sol-card reveal-on-scroll fade-in-up delay-1">
+                        <div class="sol-num">01</div>
+                        <h3>Thu thập tín hiệu vận hành</h3>
+                        <ul class="sol-list">
+                            <li>Từ CEO, leader, đội ngũ và tình huống thực tế</li>
+                            <li>Biến dữ liệu rời rạc thành bức tranh có cấu trúc</li>
+                        </ul>
+                    </div>
+                    <div class="sol-card reveal-on-scroll fade-in-up delay-2">
+                        <div class="sol-num">02</div>
+                        <h3>Chẩn đoán nguyên nhân gốc rễ</h3>
+                        <ul class="sol-list">
+                            <li>Phân cụm biểu hiện</li>
+                            <li>Xây dựng giả thuyết nguyên nhân gốc rễ</li>
+                        </ul>
+                    </div>
+                    <div class="sol-card reveal-on-scroll fade-in-up delay-1">
+                        <div class="sol-num">03</div>
+                        <h3>Xác định điểm nghẽn ưu tiên</h3>
+                        <ul class="sol-list">
+                            <li>Làm rõ vấn đề nào cần xử lý trước</li>
+                            <li>Tập trung vào đòn bẩy tạo chuyển hóa lớn</li>
+                        </ul>
+                    </div>
+                    <div class="sol-card reveal-on-scroll fade-in-up delay-2">
+                        <div class="sol-num">04</div>
+                        <h3>Xuất báo cáo và lộ trình</h3>
+                        <ul class="sol-list">
+                            <li>Insight rõ cho CEO</li>
+                            <li>Khuyến nghị scenario</li>
+                            <li>Hướng hành động có thứ tự ưu tiên</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: CORE PRODUCT -->
+    <section class="section section-dark" id="product">
+        <div class="container">
+            <div class="text-center mb-12 reveal-on-scroll fade-in-up">
+                <div class="badge mb-4" style="background: rgba(20,184,166,0.1); color: var(--c-teal);">Hệ thống lõi
+                </div>
+                <h2 class="mb-6">Hệ thống CSee 3 Lớp</h2>
+                <p style="max-width: 600px; margin: 0 auto;">CSee không chỉ mang đến kết quả phân tích. Chúng tôi cung
+                    cấp một hệ thống chẩn đoán và nâng cấp toàn diện cho tổ chức.</p>
+            </div>
+
+            <div class="system-architecture reveal-on-scroll fade-in-up delay-1">
+                <!-- Layer 1 -->
+                <div class="sys-layer grid-2 align-center">
+                    <div class="sys-content">
+                        <h3>Layer 1: Diagnostic System</h3>
+                        <p>Thu thập và phân tích dữ liệu bề mặt để phác thảo bức tranh vận hành.</p>
+                        <ul>
+                            <li>Khảo sát tổ chức</li>
+                            <li>Phân tích biểu hiện vận hành</li>
+                            <li>Radar năng lực thực thi</li>
+                            <li>Executive insight report</li>
+                        </ul>
+                    </div>
+                    <div class="sys-visual">
+                        <div class="sys-mock-block smb-1">Diagnostic Intake</div>
+                    </div>
+                </div>
+
+                <!-- Connector -->
+                <div class="sys-connector"></div>
+
+                <!-- Layer 2 -->
+                <div class="sys-layer grid-2 align-center row-reverse">
+                    <div class="sys-content">
+                        <h3>Layer 2: Problem-Solving Engine</h3>
+                        <p>Xử lý dữ liệu thô thành cái nhìn sâu sắc, tìm ra nguyên nhân gốc rễ.</p>
+                        <ul>
+                            <li>Symptom library</li>
+                            <li>Root cause hypothesis engine</li>
+                            <li>Scenario recommendation logic</li>
+                            <li>Priority framework</li>
+                        </ul>
+                    </div>
+                    <div class="sys-visual">
+                        <div class="sys-mock-block smb-2">Analysis Engine</div>
+                    </div>
+                </div>
+
+                <!-- Connector -->
+                <div class="sys-connector"></div>
+
+                <!-- Layer 3 -->
+                <div class="sys-layer grid-2 align-center">
+                    <div class="sys-content">
+                        <h3>Layer 3: Organizational Upgrade Path</h3>
+                        <p>Chuyển hóa insight thành hành động và nâng cấp năng lực dài hạn.</p>
+                        <ul>
+                            <li>Lộ trình can thiệp</li>
+                            <li>Điểm theo dõi tiến triển</li>
+                            <li>Chuẩn hóa cách đội ngũ phát hiện và xử lý vấn đề</li>
+                        </ul>
+                    </div>
+                    <div class="sys-visual">
+                        <div class="sys-mock-block smb-3">Execution Roadmap</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: DEMO REPORT PREVIEW -->
+    <section class="section section-alt" id="demo">
+        <div class="container">
+            <div class="text-center mb-12 reveal-on-scroll fade-in-up">
+                <div class="badge mb-4">Preview</div>
+                <h2 class="mb-4">Demo báo cáo chẩn đoán dành cho CEO</h2>
+                <p style="max-width: 700px; margin: 0 auto; font-size: 1.125rem;">Một bản báo cáo tốt không chỉ mô tả
+                    tình trạng. Nó phải giúp lãnh đạo nhìn ra bản chất vấn đề, thứ tự ưu tiên và hướng hành động.</p>
+            </div>
+
+            <div class="report-preview reveal-on-scroll fade-in-up delay-1">
+                <div class="rp-header">
+                    <div>
+                        <div class="rp-title">Executive Diagnosis Report</div>
+                        <div class="rp-subtitle">TechSME Operational Analysis | Q1 2026</div>
+                    </div>
+                    <div class="rp-logo">CSee</div>
+                </div>
+
+                <div class="rp-body grid grid-3">
+                    <div class="rp-col span-1">
+                        <div class="rp-card">
+                            <div class="rp-card-title">Top Executive Findings</div>
+                            <ul class="rp-list">
+                                <li style="margin-bottom: 12px;"><strong>C-Level Overload:</strong> CEO đang xử lý 80% quyết định vận hành sự vụ.</li>
+                                <li style="margin-bottom: 12px;"><strong>Alignment Gap:</strong> Quản lý cấp trung không rõ 3 ưu tiên chiến lược lõi.</li>
+                                <li><strong>Process Silos:</strong> Giao tiếp chéo khối (Sales - Ops) gãy nát, gây chậm trễ 40% deadline.</li>
+                            </ul>
+                        </div>
+                        <div class="rp-card" style="border-left: 3px solid #ef4444; background: rgba(239, 68, 68, 0.05);">
+                            <div class="rp-card-title" style="color:#ef4444;">Top Structural Risks</div>
+                            <div class="rp-text-block mb-2" style="font-weight: 500;">Rủi ro mất đà tăng trưởng trong 6 tháng nếu không phân quyền. Nhóm nhân sự chủ chốt có nguy cơ burnout cao (Burnout Risk: High).</div>
+                        </div>
+                    </div>
+                    <div class="rp-col span-2">
+                        <div class="rp-card mb-4">
+                            <div class="rp-card-title">Intervention Priority Matrix</div>
+                            <div class="rp-matrix">
+                                <div class="matrix-grid">
+                                    <div class="matrix-quad q-tl">Tác động Cao / Dễ triển khai</div>
+                                    <div class="matrix-quad q-tr">Tác động Cao / Nỗ lực lớn</div>
+                                    <div class="matrix-quad q-bl">Tác động Thấp / Dễ triển khai</div>
+                                    <div class="matrix-quad q-br">Tác động Thấp / Nỗ lực lớn</div>
+                                    
+                                    <!-- Matrix items with labels -->
+                                    <div class="matrix-item danger" style="top: 20%; left: 30%;">
+                                        <div class="m-dot"></div><span>Phân quyền quyết định</span>
+                                    </div>
+                                    <div class="matrix-item warning" style="top: 35%; left: 65%;">
+                                        <div class="m-dot"></div><span>Tái cấu trúc luồng Sales-Ops</span>
+                                    </div>
+                                    <div class="matrix-item info" style="top: 60%; left: 25%;">
+                                        <div class="m-dot"></div><span>Điều chỉnh hệ thống Meeting</span>
+                                    </div>
+                                    <div class="matrix-item" style="top: 80%; left: 80%;">
+                                        <div class="m-dot"></div><span>Khung đánh giá KPI định lượng</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="rp-card">
+                            <div class="rp-card-title">Strategic Action Roadmap</div>
+                            <div class="rp-roadmap">
+                                <div class="rm-phase">
+                                    <div class="rm-time">30 Days</div>
+                                    <div class="rm-desc">Giải phóng CEO khỏi sự vụ. Lập Ủy ban vận hành. Phân mảnh lại trách nhiệm chéo khối.</div>
+                                </div>
+                                <div class="rm-phase">
+                                    <div class="rm-time">60 Days</div>
+                                    <div class="rm-desc">Chuẩn hóa giao tiếp chéo khối. Áp dụng chuẩn SLA nội bộ cho phòng ban Ops và Sales.</div>
+                                </div>
+                                <div class="rm-phase">
+                                    <div class="rm-time">90 Days</div>
+                                    <div class="rm-desc">Đánh giá lại hệ thống OKR/KPI cho Middle Management dựa trên khung năng lực mới.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-8 reveal-on-scroll fade-in-up delay-2">
+                <div class="hero-actions" style="justify-content: center;">
+                    <a href="#contact" class="btn btn-primary">Xem demo đầy đủ</a>
+                    <a href="#contact" class="btn btn-secondary">Nhận bản tư vấn mẫu</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: USE CASES -->
+    <section class="section" id="use-cases">
+        <div class="container">
+            <div class="text-center mb-12 reveal-on-scroll fade-in-up">
+                <h2 class="mb-4">Ứng dụng thực tế của CSee</h2>
+            </div>
+
+            <div class="grid grid-2">
+                <!-- Use Case 1 -->
+                <div class="use-case-card reveal-on-scroll fade-in-up delay-1">
+                    <h3 class="uc-title">SME đang tăng trưởng nhưng nội bộ bắt đầu rối</h3>
+                    <div class="uc-detail"><strong>Bối cảnh:</strong> Doanh thu tăng, quy mô nhân sự tăng, nhưng chất
+                        lượng vận hành giảm.</div>
+                    <div class="uc-detail"><strong>Dấu hiệu:</strong> Chậm deadline thường xuyên, phàn nàn nội bộ tăng,
+                        lỗi sai lặp lại.</div>
+                    <div class="uc-detail"><strong>Vấn đề gốc thường bị bỏ lỡ:</strong> Nút thắt quy trình không theo
+                        kịp quy mô. Khung trách nhiệm bị phá vỡ.</div>
+                    <div class="uc-detail"><strong>CSee giúp điểm hóa:</strong> Cấu trúc lại bản đồ trách nhiệm và tinh
+                        gọn quy trình lõi.</div>
+                    <div class="uc-result"><strong>Kết quả:</strong> Giảm 40% lỗi vận hành nội bộ, tăng tốc độ xử lý đơn
+                        hàng.</div>
+                </div>
+
+                <!-- Use Case 2 -->
+                <div class="use-case-card reveal-on-scroll fade-in-up delay-2">
+                    <h3 class="uc-title">Doanh nghiệp phụ thuộc quá nhiều vào CEO</h3>
+                    <div class="uc-detail"><strong>Bối cảnh:</strong> Mọi quyết định lớn nhỏ đều thông qua CEO. CEO trở
+                        thành điểm nghẽn.</div>
+                    <div class="uc-detail"><strong>Dấu hiệu:</strong> CEO làm việc 14 tiếng/ngày, leader chờ lệnh, không
+                        dám chủ động.</div>
+                    <div class="uc-detail"><strong>Vấn đề gốc thường bị bỏ lỡ:</strong> Thiếu cơ chế phân quyền an toàn,
+                        luật chơi không rõ ràng.</div>
+                    <div class="uc-detail"><strong>CSee giúp điểm hóa:</strong> Xác định khoảng trống năng lực ra quyết
+                        định ở đội ngũ quản lý cấp trung.</div>
+                    <div class="uc-result"><strong>Kết quả:</strong> CEO lùi ra khỏi vận hành sự vụ, tập trung vào chiến
+                        lược.</div>
+                </div>
+
+                <!-- Use Case 3 -->
+                <div class="use-case-card reveal-on-scroll fade-in-up delay-1">
+                    <h3 class="uc-title">Đội ngũ leader chưa đủ năng lực phát hiện & xử lý vấn đề</h3>
+                    <div class="uc-detail"><strong>Bối cảnh:</strong> Quản lý cấp trung đi lên từ chuyên môn, yếu kỹ
+                        năng quản trị.</div>
+                    <div class="uc-detail"><strong>Dấu hiệu:</strong> Tránh đụng chạm, giải quyết bề mặt, vấn đề cũ liên
+                        tục tái phát.</div>
+                    <div class="uc-detail"><strong>Vấn đề gốc thường bị bỏ lỡ:</strong> Leader không có phương pháp tư
+                        duy hệ thống để chẩn đoán.</div>
+                    <div class="uc-detail"><strong>CSee giúp điểm hóa:</strong> Trang bị hệ tư duy và công cụ phân tích
+                        để leader tự đánh giá vấn đề.</div>
+                    <div class="uc-result"><strong>Kết quả:</strong> Hình thành năng lực tự chữa lành và xử lý vấn đề
+                        tại cấp bộ phận.</div>
+                </div>
+
+                <!-- Use Case 4 -->
+                <div class="use-case-card reveal-on-scroll fade-in-up delay-2">
+                    <h3 class="uc-title">Nhiều cuộc họp, nhiều việc, ít chuyển hóa thật</h3>
+                    <div class="uc-detail"><strong>Bối cảnh:</strong> Đội ngũ hoạt động hết công suất nhưng mục tiêu
+                        công ty luôn trượt.</div>
+                    <div class="uc-detail"><strong>Dấu hiệu:</strong> Cả ngày họp, việc phát sinh liên tục, không ai
+                        biết ưu tiên tột cùng là gì.</div>
+                    <div class="uc-detail"><strong>Vấn đề gốc thường bị bỏ lỡ:</strong> Đứt gãy trong cấu trúc mục tiêu
+                        (Alignment Gap).</div>
+                    <div class="uc-detail"><strong>CSee giúp điểm hóa:</strong> Đánh giá mức độ lệch pha mục tiêu giữa
+                        các phòng ban.</div>
+                    <div class="uc-result"><strong>Kết quả:</strong> Xóa bỏ công việc rác, tập trung 80% nguồn lực vào
+                        20% đòn bẩy.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: CASE STUDY -->
+    <section class="section section-alt" id="case-study">
+        <div class="container">
+            <div class="text-center mb-12 reveal-on-scroll fade-in-up">
+                <div class="badge mb-4">Câu chuyện thực hiện</div>
+                <h2 class="mb-4">Những chuyển biến từ thực tế</h2>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="cs-card reveal-on-scroll fade-in-up delay-1">
+                    <div class="cs-image">
+                        <div class="cs-img-placeholder">Tech Services</div>
+                    </div>
+                    <div class="cs-content">
+                        <div class="cs-tag">Doanh nghiệp dịch vụ (150+ NV)</div>
+                        <h3 class="cs-title">Giải quyết bài toán "Leader làm thay lính"</h3>
+                        <p><strong>Bối cảnh:</strong> Leader kiệt sức, năng suất phòng ban giảm.</p>
+                        <p><strong>Điểm nghẽn gốc:</strong> Cơ chế giao việc và đánh giá năng lực sai lệch.</p>
+                        <p><strong>Chuyển biến:</strong> Xây dựng lại Alignment System, hiệu suất tăng 30% trong 2 quý.
+                        </p>
+                        <a href="#" class="cs-link mt-4">Xem chi tiết &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="cs-card reveal-on-scroll fade-in-up delay-2">
+                    <div class="cs-image">
+                        <div class="cs-img-placeholder">Retail Growth</div>
+                    </div>
+                    <div class="cs-content">
+                        <div class="cs-tag">Chuỗi bán lẻ (Quy mô 50 VP)</div>
+                        <h3 class="cs-title">Tăng trưởng nhanh nhưng Leadership Lag</h3>
+                        <p><strong>Bối cảnh:</strong> Tăng trưởng 200% nhưng chất lượng dịch vụ khách hàng sụt giảm
+                            nghiêm trọng.</p>
+                        <p><strong>Điểm nghẽn gốc:</strong> Điểm mù trong quản trị chất lượng cấp trung tại cửa hàng.
+                        </p>
+                        <p><strong>Chuyển biến:</strong> Chuẩn hóa framework phát hiện vấn đề tại điểm bán.</p>
+                        <a href="#" class="cs-link mt-4">Xem chi tiết &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="cs-card reveal-on-scroll fade-in-up delay-3">
+                    <div class="cs-image">
+                        <div class="cs-img-placeholder">Manufacturing</div>
+                    </div>
+                    <div class="cs-content">
+                        <div class="cs-tag">Công ty sản xuất (Quy mô vừa)</div>
+                        <h3 class="cs-title">Tổ chức nhiều vấn đề lặp, thiếu hệ thống</h3>
+                        <p><strong>Bối cảnh:</strong> Quy trình liên tục lỗi nhịp giữa sản xuất và kho bãi.</p>
+                        <p><strong>Điểm nghẽn gốc:</strong> Đứt gãy giao tiếp (Communication Silos) giữa 2 bộ phận.</p>
+                        <p><strong>Chuyển biến:</strong> Xóa bỏ điểm mù giao tiếp, thời gian xử lý sự cố giảm từ 2 ngày
+                            xuống 2 giờ.</p>
+                        <a href="#" class="cs-link mt-4">Xem chi tiết &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8: VALUES -->
+    <section class="section section-dark" id="values">
+        <div class="container">
+            <div class="text-center mb-12 reveal-on-scroll fade-in-up">
+                <h2 class="mb-4">Không chỉ chỉ ra vấn đề. CSee giúp tổ chức nâng cấp năng lực giải quyết vấn đề.</h2>
+                <p style="max-width: 800px; margin: 0 auto; font-size: 1.125rem;">Giá trị của CSee không nằm ở việc tạo
+                    thêm một lớp báo cáo. Giá trị nằm ở việc giúp lãnh đạo ra quyết định tốt hơn và giúp tổ chức hình
+                    thành năng lực xử lý vấn đề có hệ thống.</p>
+            </div>
+
+            <div class="val-pillars grid grid-5">
+                <div class="val-pillar reveal-on-scroll fade-in-up delay-1">
+                    <div class="vp-icon">01</div>
+                    <div class="vp-title">Thấy sớm hơn</div>
+                </div>
+                <div class="val-pillar reveal-on-scroll fade-in-up delay-2">
+                    <div class="vp-icon">02</div>
+                    <div class="vp-title">Hiểu sâu hơn</div>
+                </div>
+                <div class="val-pillar reveal-on-scroll fade-in-up delay-3">
+                    <div class="vp-icon">03</div>
+                    <div class="vp-title">Ưu tiên đúng hơn</div>
+                </div>
+                <div class="val-pillar reveal-on-scroll fade-in-up delay-1">
+                    <div class="vp-icon">04</div>
+                    <div class="vp-title">Hành động rõ hơn</div>
+                </div>
+                <div class="val-pillar reveal-on-scroll fade-in-up delay-2">
+                    <div class="vp-icon">05</div>
+                    <div class="vp-title">Bền vững hơn</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 9: CAPABILITIES -->
+    <section class="section section-alt" id="capabilities">
+        <div class="container">
+            <div class="text-center mb-12 reveal-on-scroll fade-in-up">
+                <div class="badge mb-4">Năng lực lõi</div>
+                <h2 class="mb-4">Thế mạnh của CSee</h2>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="cap-card reveal-on-scroll fade-in-up delay-1">
+                    <div class="cap-title">Tư duy hệ thống, không xử lý rời rạc</div>
+                </div>
+                <div class="cap-card reveal-on-scroll fade-in-up delay-2">
+                    <div class="cap-title">Gần thực tế vận hành SME</div>
+                </div>
+                <div class="cap-card reveal-on-scroll fade-in-up delay-3">
+                    <div class="cap-title">Chuyển biểu hiện thành chẩn đoán, chẩn đoán thành ưu tiên</div>
+                </div>
+                <div class="cap-card reveal-on-scroll fade-in-up delay-1">
+                    <div class="cap-title">Chuyển ưu tiên thành lộ trình hành động</div>
+                </div>
+                <div class="cap-card reveal-on-scroll fade-in-up delay-2">
+                    <div class="cap-title">Dễ hiểu với CEO</div>
+                </div>
+                <div class="cap-card reveal-on-scroll fade-in-up delay-3">
+                    <div class="cap-title">Đủ sâu với đội ngũ lãnh đạo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 10: WORKFLOW -->
+    <section class="section" id="workflow">
+        <div class="container">
+            <div class="text-center mb-12 reveal-on-scroll fade-in-up">
+                <h2 class="mb-4">Quy trình làm việc</h2>
+            </div>
+
+            <div class="timeline reveal-on-scroll fade-in-up delay-1">
+                <div class="tl-progress"></div>
+                <div class="tl-steps">
+                    <div class="tl-step">
+                        <div class="tl-dot"></div>
+                        <div class="tl-content">
+                            <div class="tl-num">Bước 1</div>
+                            <h3 class="tl-title">Tiếp nhận bối cảnh tổ chức</h3>
+                        </div>
+                    </div>
+                    <div class="tl-step">
+                        <div class="tl-dot"></div>
+                        <div class="tl-content">
+                            <div class="tl-num">Bước 2</div>
+                            <h3 class="tl-title">Thu thập tín hiệu và dữ liệu biểu hiện</h3>
+                        </div>
+                    </div>
+                    <div class="tl-step">
+                        <div class="tl-dot"></div>
+                        <div class="tl-content">
+                            <div class="tl-num">Bước 3</div>
+                            <h3 class="tl-title">Chẩn đoán hệ thống</h3>
+                        </div>
+                    </div>
+                    <div class="tl-step">
+                        <div class="tl-dot"></div>
+                        <div class="tl-content">
+                            <div class="tl-num">Bước 4</div>
+                            <h3 class="tl-title">Xuất insight report cho CEO</h3>
+                        </div>
+                    </div>
+                    <div class="tl-step">
+                        <div class="tl-dot"></div>
+                        <div class="tl-content">
+                            <div class="tl-num">Bước 5</div>
+                            <h3 class="tl-title">Đề xuất lộ trình xử lý ưu tiên</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 11: INSIGHTS -->
+    <section class="section section-alt" id="insight">
+        <div class="container">
+            <div class="text-center mb-12 reveal-on-scroll fade-in-up">
+                <div class="badge mb-4">Tài nguyên</div>
+                <h2 class="mb-4">Insight & Chẩn đoán</h2>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="insight-card reveal-on-scroll fade-in-up delay-1">
+                    <div class="isc-image">
+                        <div class="isc-img-placeholder">Executive Report</div>
+                    </div>
+                    <div class="isc-content">
+                        <h3 class="isc-title">5 dấu hiệu tổ chức đang giải quyết sai vấn đề</h3>
+                        <p>Nhiều lãnh đạo dành quá nhiều nguồn lực để dập những ngọn lửa bề mặt mà quên đi nguyên nhân
+                            cốt lõi.</p>
+                        <a href="#" class="isc-link">Xem thêm &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="insight-card reveal-on-scroll fade-in-up delay-2">
+                    <div class="isc-image">
+                        <div class="isc-img-placeholder">Leadership Insight</div>
+                    </div>
+                    <div class="isc-content">
+                        <h3 class="isc-title">Vì sao nhiều leader rất bận nhưng tổ chức vẫn không tiến?</h3>
+                        <p>Bẫy bận rộn (Busy Trap) ở cấp quản lý trung gian và cách thiết lập lại Alignment với mục tiêu
+                            lõi.</p>
+                        <a href="#" class="isc-link">Xem thêm &rarr;</a>
+                    </div>
+                </div>
+
+                <div class="insight-card reveal-on-scroll fade-in-up delay-3">
+                    <div class="isc-image">
+                        <div class="isc-img-placeholder">Diagnostic Guide</div>
+                    </div>
+                    <div class="isc-content">
+                        <h3 class="isc-title">Cách nhìn ra nguyên nhân gốc rễ trước khi vấn đề bùng phát</h3>
+                        <p>Phương pháp chẩn đoán sớm dựa trên các tín hiệu cận biên trong giao tiếp và vận hành nội bộ.
+                        </p>
+                        <a href="#" class="isc-link">Xem thêm &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 12: FAQ -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="text-center mb-12 reveal-on-scroll fade-in-up">
+                <h2 class="mb-4">Câu hỏi thường gặp</h2>
+            </div>
+
+            <div class="faq-container reveal-on-scroll fade-in-up delay-1">
+                <div class="faq-item active">
+                    <div class="faq-question">1. CSee khác gì với tư vấn thông thường?</div>
+                    <div class="faq-answer">
+                        <p>Tư vấn thường đưa ra phương án giải quyết dựa trên kinh nghiệm bề mặt. CSee là một hệ thống
+                            chẩn đoán thực thi diện rộng, dùng dữ liệu và cấu trúc logic để tìm ra nguyên nhân gốc rễ
+                            trước khi đưa ra bất kỳ can thiệp nào, giúp tổ chức tự hình thành năng lực xử lý vấn đề.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">2. CSee khác gì với một bài khảo sát nội bộ?</div>
+                    <div class="faq-answer">
+                        <p>Khảo sát nội bộ chủ yếu đo lường sự hài lòng hoặc mức độ gắn kết. CSee đo mức độ đứt gãy
+                            trong vận hành, phát hiện điểm mù trong cấu trúc mục tiêu và định vị chính xác điểm nghẽn hệ
+                            thống làm giảm năng lực thực thi.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">3. CSee phù hợp với doanh nghiệp quy mô nào?</div>
+                    <div class="faq-answer">
+                        <p>Phù hợp nhất với SME đang trong giai đoạn tăng trưởng nhanh nhưng cấu trúc quản trị không
+                            theo kịp, hoặc các doanh nghiệp từ 50 nhân sự trở lên đang gặp tình trạng chi phí tăng cao
+                            nhưng hiệu quả thực thi giảm sút.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">4. CEO cần tham gia ở mức độ nào?</div>
+                    <div class="faq-answer">
+                        <p>CEO chỉ cần tham gia ở bước định vị ban đầu và đánh giá insight cuối cùng để ra quyết định
+                            chiến lược. Cấu trúc thu thập dữ liệu và chẩn đoán sẽ được chạy trực tiếp qua hệ thống và
+                            đội ngũ, không chiếm dụng thời gian hàng ngày của CEO.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">5. Sau báo cáo, CSee có hỗ trợ lộ trình xử lý không?</div>
+                    <div class="faq-answer">
+                        <p>Có. Báo cáo chẩn đoán của CSee luôn đi kèm với lộ trình can thiệp (Execution Roadmap). Chúng
+                            tôi có thể đồng hành cùng doanh nghiệp trong việc triển khai giải quyết các điểm nghẽn với
+                            thứ tự ưu tiên rõ ràng.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">6. CSee giúp ích gì nếu doanh nghiệp đang tăng trưởng nhanh?</div>
+                    <div class="faq-answer">
+                        <p>Tăng trưởng nhanh thường che lấp các đứt gãy quản trị (Growth Hides Sins). CSee giúp hệ thống
+                            hóa năng lực quản lý để đảm bảo việc mở rộng quy mô không làm gãy vỡ hệ thống vận hành lõi.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">7. Bao lâu có thể nhìn ra insight ban đầu?</div>
+                    <div class="faq-answer">
+                        <p>Thông thường từ 2 đến 4 tuần tùy quy mô tổ chức. Hệ thống sẽ có một bản báo cáo nhanh
+                            (Preliminary Diagnostic Report) trong 7 ngày đầu để CEO thấy được sự lệch pha lớn nhất trong
+                            cấu trúc hiện tại.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 13: FORM ĐĂNG KÝ TƯ VẤN -->
+    <section class="section section-alt" id="contact">
+        <div class="container">
+            <div class="lead-capture-wrapper grid-2">
+                <div class="lc-content reveal-on-scroll fade-in-up">
+                    <div class="badge mb-4">Liên hệ</div>
+                    <h2 class="mb-4">Đăng ký tư vấn chẩn đoán ban đầu</h2>
+                    <p class="mb-8" style="font-size: 1.125rem;">Để lại thông tin để CSee hiểu bối cảnh doanh nghiệp của
+                        bạn và đề xuất hướng tiếp cận phù hợp.</p>
+
+                    <div class="lc-info-grid">
+                        <div class="lc-info-item">
+                            <div class="lc-info-label">Hotline</div>
+                            <div class="lc-info-value">090 123 4567</div>
+                        </div>
+                        <div class="lc-info-item">
+                            <div class="lc-info-label">Email</div>
+                            <div class="lc-info-value">info@csee.vn</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lc-form-container reveal-on-scroll fade-in-up delay-1">
+                    <form class="lc-form" id="consultation-form">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="name">Họ và tên</label>
+                                <input type="text" id="name" class="form-control" placeholder="Nguyễn Văn A" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="title">Chức danh</label>
+                                <input type="text" id="title" class="form-control" placeholder="CEO / Founder">
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Công ty</label>
+                                <input type="text" id="company" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="size">Quy mô nhân sự</label>
+                                <select id="size" class="form-control">
+                                    <option value="">Chọn quy mô</option>
+                                    <option value="1-50">Dưới 50 người</option>
+                                    <option value="51-150">51 - 150 người</option>
+                                    <option value="150+">Trên 150 người</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email công việc</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Số điện thoại</label>
+                                <input type="tel" id="phone" class="form-control" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width mt-4">
+                            <label for="problem">Doanh nghiệp đang gặp vấn đề gì?</label>
+                            <textarea id="problem" class="form-control" rows="3"
+                                placeholder="Mô tả ngắn gọn khó khăn hiện tại..."></textarea>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="priority">Mức độ ưu tiên hiện tại</label>
+                            <select id="priority" class="form-control">
+                                <option value="">Chọn mức ưu tiên</option>
+                                <option value="high">Rất cao - Cần xử lý ngay</option>
+                                <option value="medium">Bình thường - Đang tìm hiểu giải pháp</option>
+                                <option value="low">Thấp - Lên kế hoạch cho quý sau</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary form-submit mt-4" style="width: 100%;">Gửi yêu cầu
+                            tư vấn</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 14: FINAL CTA -->
+    <section class="section section-dark text-center" style="padding: var(--sp-32) 0;">
+        <div class="container reveal-on-scroll fade-in-up">
+            <h2 class="mb-4" style="font-size: 3rem;">Bắt đầu từ việc nhìn đúng vấn đề</h2>
+            <p class="mb-8" style="max-width: 700px; margin: 0 auto; font-size: 1.25rem;">Khi vấn đề được nhìn đúng, tổ
+                chức mới có thể xử lý đúng, ưu tiên đúng và tiến lên bền vững.</p>
+            <div class="hero-actions" style="justify-content: center;">
+                <a href="#contact" class="btn btn-primary"
+                    style="background: var(--c-white); color: var(--c-navy);">Đăng ký tư vấn</a>
+                <a href="#demo" class="btn btn-secondary"
+                    style="border-color: rgba(255,255,255,0.3); background: transparent; color: var(--c-white);">Xem
+                    demo báo cáo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo mb-4">CSee</div>
+                    <p>Hệ thống giải quyết vấn đề cho tổ chức. Giúp lãnh đạo nhìn đúng gốc rễ và nâng tầm năng lực thực
+                        thi hệ thống.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 class="mb-4 text-white">Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">Về CSee</a></li>
+                        <li><a href="#solutions">Giải pháp</a></li>
+                        <li><a href="#cases">Ứng dụng thực tế</a></li>
+                        <li><a href="#insight">Tài nguyên</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4 class="mb-4 text-white">Liên hệ</h4>
+                    <p><strong>Hotline:</strong> 090 123 4567</p>
+                    <p><strong>Email:</strong> info@csee.vn</p>
+                    <p><strong>Địa chỉ:</strong> Tầng 15, Vinacomin Tower, 5, Dương Đình Nghệ, Hà Nội</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CSee System. All rights reserved.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="LinkedIn">IN</a>
+                    <a href="#" aria-label="Facebook">FB</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+</body>
+
+</html>
